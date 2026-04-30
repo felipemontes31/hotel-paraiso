@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservas</title>
+
+     <center>
+        <h2>RESERVAS</h2><br><br>
+    </center>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="Script/scrypt.js"></script>
+</head>
+<body>
+    <header class="main-header">
+    <img src="image/logo-hotel-paraiso.png" alt="Logo-tipo" class="Logo-tipo">
+    </header>
+
+     <form class="formulario-grid">
+    <!-- Coluna 1 -->
+    <div class="campo">
+        <label>Nome</label>
+        <input type="text" id="nome" name="nome">
+    </div>
+     <form class="formulario-grid">
+    <!-- Coluna 1 -->
+    <div class="campo">
+        <label>Telefone</label>
+        <input type="text" id="telefone" name="telefone">
+    </div>
+     <form class="formulario-grid">
+    <!-- Coluna 1 -->
+    <div class="campo">
+        <label>Email</label>
+        <input type="text" id="email" name="email">
+    </div>
+    <div class="campo">
+        <label>Hóspedes:</label>
+        <select name="hospedes" id="hospedes">
+            <option value="" disabled selected hidden></option>
+            <option value="0">0</option>
+            <option value="1">2</option>
+            <option value="3">3</option>
+        </select>
+    </div>
+    <div class="campo">
+        <label>Tipo de Acomodação:</label>
+        <select name="acomodacao" id="acomodacao">
+            <option value="" disabled selected hidden></option>
+            <option value="SuiteLuxo">Suíte Luxo</option>
+            <option value="QuartoCasal">Quarto de Casal</option>
+            <option value="QuartoSol">Quarto Solteiro</option>
+            <option value="QuartoMar">Quarto Mar</option>
+            <option value="SuiteFamília">Suíte Família</option>
+            <option value="QuartoEconomico">Quarto Econômico</option>
+            <option value=" SuiteMaster">Suíte Master</option>
+            <option value="QuartoJardim">Quarto Jardim</option>
+            <option value="QuartoPremium">Quarto Premium</option>
+            <option value="ChaleParaiso">Chalé Paraíso</option>
+        </select>
+    </div>
+
+     <div class="campo">
+        <label>Forma de Pagamento:</label>
+        <select name="formpg" id="formpg">
+            <option value="" disabled selected hidden></option>
+            <option value="dinheiro">dinheiro</option>
+            <option value="débito">débito</option>
+            <option value="crédito">crédito</option>
+            <option value="pix">pix</option>
+        </select>
+    </div>
+
+    <div class="campo">
+        <label>Data de Entrada</label>
+        <input type="date" id="dtentrada" name="dtentrada">
+    </div>
+     <div class="campo">
+        <label>Data de Saída</label>
+        <input type="date" id="dtsaida" name="dtsaida">
+    </div>
+
+    <div class="campo">
+        <label>Necessidade Especial ?:</label>
+        <select name="necessidades" id="necessidades">
+            <option value="" disabled selected hidden></option>
+            <option value="Sim">Sim</option>
+            <option value="Nao">Não</option>
+        </select>
+    </div>
+     <div class="campo">
+        <label>Observação</label>
+        <input type="text" id="obs" name="obs">
+    </div>
+
+    <input type="reset" value="CADASTRAR"  onclick="cadastrareservas()">
+    <input type="button" value= "   VOLTAR   " onclick="voltar()">
+    <input type="reset" value="LIMPAR" onclick="limpar()">
+</body>
+</html>
